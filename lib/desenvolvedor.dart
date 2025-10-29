@@ -10,6 +10,6 @@ class Desenvolvedor extends Funcionario{
   }
 
   @override
-  double calcularBonus() => salario * 0.1;
+  double calcularBonus() => salario * 0.15;
 
 }
